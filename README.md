@@ -77,6 +77,19 @@ A typical loop: `vroid_start` → `vroid_screenshot` → look at the image → `
 - UI coordinates and class names are version-specific (verified on 2.17.1). A VRoid update can break the bridge until the IL2CPP names are updated.
 - A corrupted VRoid installation fails at startup with `globalgamemanagers` / `data.unity3d` errors. Reinstall VRoid if that happens.
 
+## Disclaimer & legal notice
+
+This project is an **unofficial community tool**. It is not affiliated with, endorsed by, sponsored by, or connected to pixiv Inc. or the VRoid Studio team.
+
+- **"VRoid Studio"** and all related names, logos and assets are trademarks or copyrights of their respective owners (pixiv Inc.). They are used here only to describe which application this tool works with.
+- **No VRoid Studio files are included or redistributed** in this repository. The repository contains only original source code written for this project. `VRoidBridge.dll` and `inject.exe` are built from that source.
+- The native bridge **interoperates** with a copy of VRoid Studio that you have installed and are licensed to use. The tool does not bypass licensing, DRM or copy protection; it only calls internal methods of the running application to automate the UI. To use it you must have your own valid installation of VRoid Studio and comply with its End User License Agreement.
+- **No warranty.** The software is provided "as is", without warranty of any kind, express or implied. The authors are not liable for any damage, data loss, corrupted avatar projects, or terms-of-service consequences arising from its use. Use at your own risk.
+- **No assets are redistributed** (no models, textures, avatars or other content created in or shipped with VRoid Studio).
+- If a rights holder objects to this project, it can be removed or adjusted on request.
+
+Nothing in this section constitutes legal advice. If you plan to use this commercially or redistribute it, review the applicable VRoid Studio terms and your local law yourself.
+
 ## License
 
-MIT – see `LICENSE`.
+Original source code in this repository is licensed under the **MIT License** – see `LICENSE`. The VRoid Studio application itself and all its content remain under the terms of their respective owners and are not covered by this license.
