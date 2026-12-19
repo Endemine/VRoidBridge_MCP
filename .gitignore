@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.obj
+*.exp
+*.lib
+*.pdb
+*.log
+*.png
+.vs/
+node_modules/
